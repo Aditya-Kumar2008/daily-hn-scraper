@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-11-28
+**Generated on:** 2026-11-29
 
-### 1. [Farewell](https://github.com/p-e-w/heretic/issues/601)
-**Score:** 686 | **By:** nolist_policy | [Comments](https://news.ycombinator.com/item?id=50676672)
+### 1. [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+**Score:** 391 | **By:** bloopernova | [Comments](https://news.ycombinator.com/item?id=50686688)
 
-### 2. [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)
-**Score:** 350 | **By:** DeepLogin | [Comments](https://news.ycombinator.com/item?id=50676723)
+### 2. [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)
+**Score:** 118 | **By:** robin_reala | [Comments](https://news.ycombinator.com/item?id=50687538)
 
-### 3. [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html)
-**Score:** 407 | **By:** abedelez | [Comments](https://news.ycombinator.com/item?id=50676390)
+### 3. [Perplexity and Cloudflare Decision Models Carry China Bias](https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias)
+**Score:** 28 | **By:** mishana4life | [Comments](https://news.ycombinator.com/item?id=50688934)
 
-### 4. [If AI takes every job who will buy things?](https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things)
-**Score:** 21 | **By:** coryalthoff | [Comments](https://news.ycombinator.com/item?id=50679023)
+### 4. [Borland's DOS compilers, rebuilt from their own binaries](https://github.com/abedegno/borland-reborn)
+**Score:** 98 | **By:** frostbyte7 | [Comments](https://news.ycombinator.com/item?id=50687448)
 
-### 5. [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
-**Score:** 61 | **By:** machinerychorus | [Comments](https://news.ycombinator.com/item?id=50678273)
+### 5. [Google account banned due to Gemini usage](https://twitter.com/complex_maths/status/2126864616538165581)
+**Score:** 357 | **By:** tarr11 | [Comments](https://news.ycombinator.com/item?id=50687973)
 
-### 6. [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
-**Score:** 118 | **By:** homarp | [Comments](https://news.ycombinator.com/item?id=50676752)
+### 6. [Disk Utility needs loving care and attention](https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/)
+**Score:** 99 | **By:** zdw | [Comments](https://news.ycombinator.com/item?id=50678153)
 
-### 7. [Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/)
-**Score:** 84 | **By:** BaudouinVH | [Comments](https://news.ycombinator.com/item?id=50677091)
+### 7. [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
+**Score:** 61 | **By:** bpierre | [Comments](https://news.ycombinator.com/item?id=50678242)
 
-### 8. [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI)
-**Score:** 33 | **By:** RiccardoSottini | [Comments](https://news.ycombinator.com/item?id=50677861)
+### 8. [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
+**Score:** 70 | **By:** v3gas | [Comments](https://news.ycombinator.com/item?id=50665337)
 
-### 9. [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
-**Score:** 487 | **By:** nreece | [Comments](https://news.ycombinator.com/item?id=50674218)
+### 9. [Salesforce: Turning a Freescale Dev Board into a Macintosh](https://bbenchoff.com/pages/Salesforce.html)
+**Score:** 3 | **By:** wanderingjew | [Comments](https://news.ycombinator.com/item?id=50689469)
 
-### 10. [Diablo II](https://www.filfre.net/2026/11/diablo-ii/)
-**Score:** 118 | **By:** doppp | [Comments](https://news.ycombinator.com/item?id=50676199)
+### 10. [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
+**Score:** 176 | **By:** peter_d_sherman | [Comments](https://news.ycombinator.com/item?id=50685643)
 
