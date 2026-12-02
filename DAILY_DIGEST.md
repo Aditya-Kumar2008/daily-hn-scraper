@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-11-30
+**Generated on:** 2026-12-02
 
-### 1. [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277)
-**Score:** 287 | **By:** aklein | [Comments](https://news.ycombinator.com/item?id=50701252)
+### 1. [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
+**Score:** 1208 | **By:** mtw14 | [Comments](https://news.ycombinator.com/item?id=50718402)
 
-### 2. [DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)
-**Score:** 111 | **By:** ersinesen | [Comments](https://news.ycombinator.com/item?id=50703563)
+### 2. [Can we stop with the vulnerability fear, uncertainty and doubt, please](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/)
+**Score:** 151 | **By:** infosecau | [Comments](https://news.ycombinator.com/item?id=50723511)
 
-### 3. [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
-**Score:** 669 | **By:** rreyes1979 | [Comments](https://news.ycombinator.com/item?id=50698903)
+### 3. [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic)
+**Score:** 75 | **By:** jacquesm | [Comments](https://news.ycombinator.com/item?id=50724245)
 
-### 4. [Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
-**Score:** 60 | **By:** mfrw | [Comments](https://news.ycombinator.com/item?id=50704184)
+### 4. [OpenMono: The open-source mono font](https://openmono.com/)
+**Score:** 55 | **By:** hn-aarvin | [Comments](https://news.ycombinator.com/item?id=50724381)
 
-### 5. [Quantum Quasi-polynomial algorithms for lattice problems](https://scottaaronson.blog/?p=10405)
-**Score:** 31 | **By:** adamkurkiewicz | [Comments](https://news.ycombinator.com/item?id=50704958)
+### 5. [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
+**Score:** 70 | **By:** gmays | [Comments](https://news.ycombinator.com/item?id=50724017)
 
-### 6. [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/)
-**Score:** 424 | **By:** umjunsik132 | [Comments](https://news.ycombinator.com/item?id=50699217)
+### 6. [Advent of Code 2026](https://adventofcode.com/)
+**Score:** 446 | **By:** saisundar | [Comments](https://news.ycombinator.com/item?id=50698717)
 
-### 7. [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)
-**Score:** 26 | **By:** jumploops | [Comments](https://news.ycombinator.com/item?id=50704996)
+### 7. [TinyGo 0.45.0 Released](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
+**Score:** 27 | **By:** iaaan | [Comments](https://news.ycombinator.com/item?id=50724771)
 
-### 8. [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)
-**Score:** 23 | **By:** Vxtzq | [Comments](https://news.ycombinator.com/item?id=50705136)
+### 8. [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
+**Score:** 514 | **By:** burntsushi | [Comments](https://news.ycombinator.com/item?id=50717444)
 
-### 9. [A 5090 has more transistors than existed on the planet in 1972](https://piyh.github.io/transistor-history-vs-flagship-devices/)
-**Score:** 200 | **By:** piyh | [Comments](https://news.ycombinator.com/item?id=50703799)
+### 9. [Michael Levin's "Platonic Space Hypothesis" aims to explain emergent behavior](https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/)
+**Score:** 145 | **By:** ivell | [Comments](https://news.ycombinator.com/item?id=50718594)
 
-### 10. [iOS on iPod Nano](https://github.com/nfzerox/iOSOniPodNano)
-**Score:** 91 | **By:** msephton | [Comments](https://news.ycombinator.com/item?id=50678290)
+### 10. [Bacteria linked to inflammatory bowel disease identified with help from gamers](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers)
+**Score:** 198 | **By:** gmays | [Comments](https://news.ycombinator.com/item?id=50720734)
 
