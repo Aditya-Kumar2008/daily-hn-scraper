@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-03
+**Generated on:** 2026-12-04
 
-### 1. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
-**Score:** 2255 | **By:** intunderflow | [Comments](https://news.ycombinator.com/item?id=50730738)
+### 1. [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
+**Score:** 56 | **By:** cbeuw | [Comments](https://news.ycombinator.com/item?id=50762585)
 
-### 2. [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
-**Score:** 41 | **By:** tastyface | [Comments](https://news.ycombinator.com/item?id=50742477)
+### 2. [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/)
+**Score:** 47 | **By:** theanonymousone | [Comments](https://news.ycombinator.com/item?id=50761885)
 
-### 3. [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
-**Score:** 793 | **By:** cpach | [Comments](https://news.ycombinator.com/item?id=50736464)
+### 3. [Got PQC?](https://www.gotpqc.com)
+**Score:** 177 | **By:** owenthejumper | [Comments](https://news.ycombinator.com/item?id=50759568)
 
-### 4. [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
-**Score:** 897 | **By:** jvdheyden | [Comments](https://news.ycombinator.com/item?id=50734452)
+### 4. [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
+**Score:** 29 | **By:** kls0e | [Comments](https://news.ycombinator.com/item?id=50762368)
 
-### 5. [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)
-**Score:** 154 | **By:** ronyw7 | [Comments](https://news.ycombinator.com/item?id=50740535)
+### 5. [HN Jobs Trends](https://hnjobs.mathieularose.com/)
+**Score:** 22 | **By:** rzk | [Comments](https://news.ycombinator.com/item?id=50762554)
 
-### 6. [The E-ink Computing Challenge](https://riddle.press/the-e-ink-computing-challenge/)
-**Score:** 175 | **By:** wilabroard | [Comments](https://news.ycombinator.com/item?id=50705804)
+### 6. [Examining a vintage RAM chip, I find a counterfeit with a different die (2017)](https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html)
+**Score:** 49 | **By:** dverlaeckt80 | [Comments](https://news.ycombinator.com/item?id=50746915)
 
-### 7. [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me)
-**Score:** 504 | **By:** vishnugupta | [Comments](https://news.ycombinator.com/item?id=50732864)
+### 7. [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
+**Score:** 279 | **By:** hannob | [Comments](https://news.ycombinator.com/item?id=50758376)
 
-### 8. [HTML esoterica – en-GB vs. en_GB](https://www.htmhell.dev/adventcalendar/2026/1/)
-**Score:** 62 | **By:** edent | [Comments](https://news.ycombinator.com/item?id=50711763)
+### 8. [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
+**Score:** 328 | **By:** sheep1165 | [Comments](https://news.ycombinator.com/item?id=50760520)
 
-### 9. [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880)
-**Score:** 459 | **By:** jonbaer | [Comments](https://news.ycombinator.com/item?id=50730556)
+### 9. [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
+**Score:** 216 | **By:** ingve | [Comments](https://news.ycombinator.com/item?id=50758542)
 
-### 10. [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/)
-**Score:** 330 | **By:** thomasm6m6 | [Comments](https://news.ycombinator.com/item?id=50740554)
+### 10. [US banks are sharing Social Security numbers with advertising giants Reddit, X](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/)
+**Score:** 283 | **By:** DeepLogin | [Comments](https://news.ycombinator.com/item?id=50759957)
 
