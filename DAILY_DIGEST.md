@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-04
+**Generated on:** 2026-12-05
 
-### 1. [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)
-**Score:** 56 | **By:** cbeuw | [Comments](https://news.ycombinator.com/item?id=50762585)
+### 1. [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)
+**Score:** 753 | **By:** tornikeo | [Comments](https://news.ycombinator.com/item?id=50772169)
 
-### 2. [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/)
-**Score:** 47 | **By:** theanonymousone | [Comments](https://news.ycombinator.com/item?id=50761885)
+### 2. [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
+**Score:** 217 | **By:** throw0101d | [Comments](https://news.ycombinator.com/item?id=50772977)
 
-### 3. [Got PQC?](https://www.gotpqc.com)
-**Score:** 177 | **By:** owenthejumper | [Comments](https://news.ycombinator.com/item?id=50759568)
+### 3. [Cryptography changes in OpenSSH (in OpenBSD -current)](https://www.undeadly.org/cgi?action=article;sid=20261205121940)
+**Score:** 26 | **By:** upofadown | [Comments](https://news.ycombinator.com/item?id=50774635)
 
-### 4. [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv)
-**Score:** 29 | **By:** kls0e | [Comments](https://news.ycombinator.com/item?id=50762368)
+### 4. [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)
+**Score:** 433 | **By:** DeepLogin | [Comments](https://news.ycombinator.com/item?id=50771319)
 
-### 5. [HN Jobs Trends](https://hnjobs.mathieularose.com/)
-**Score:** 22 | **By:** rzk | [Comments](https://news.ycombinator.com/item?id=50762554)
+### 5. [Exercise may increase muscle size primarily by reducing protein breakdown](https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1)
+**Score:** 52 | **By:** gavinray | [Comments](https://news.ycombinator.com/item?id=50773964)
 
-### 6. [Examining a vintage RAM chip, I find a counterfeit with a different die (2017)](https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html)
-**Score:** 49 | **By:** dverlaeckt80 | [Comments](https://news.ycombinator.com/item?id=50746915)
+### 6. [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
+**Score:** 559 | **By:** DeepLogin | [Comments](https://news.ycombinator.com/item?id=50770970)
 
-### 7. [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
-**Score:** 279 | **By:** hannob | [Comments](https://news.ycombinator.com/item?id=50758376)
+### 7. [OpenEMR Electronic Health Record Platform Under Siege](https://www.vulncheck.com/blog/openemr-under-siege)
+**Score:** 59 | **By:** ersinesen | [Comments](https://news.ycombinator.com/item?id=50772881)
 
-### 8. [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)
-**Score:** 328 | **By:** sheep1165 | [Comments](https://news.ycombinator.com/item?id=50760520)
+### 8. [OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs)
+**Score:** 45 | **By:** tosh | [Comments](https://news.ycombinator.com/item?id=50773105)
 
-### 9. [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
-**Score:** 216 | **By:** ingve | [Comments](https://news.ycombinator.com/item?id=50758542)
+### 9. [Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic](https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/)
+**Score:** 21 | **By:** mvip | [Comments](https://news.ycombinator.com/item?id=50773634)
 
-### 10. [US banks are sharing Social Security numbers with advertising giants Reddit, X](https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/)
-**Score:** 283 | **By:** DeepLogin | [Comments](https://news.ycombinator.com/item?id=50759957)
+### 10. [Pond – A Linux Operating System](https://www.butterfly.so/pond)
+**Score:** 23 | **By:** qifzer | [Comments](https://news.ycombinator.com/item?id=50774280)
 
