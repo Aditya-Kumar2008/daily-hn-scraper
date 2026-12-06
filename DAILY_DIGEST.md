@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-05
+**Generated on:** 2026-12-06
 
-### 1. [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)
-**Score:** 753 | **By:** tornikeo | [Comments](https://news.ycombinator.com/item?id=50772169)
+### 1. [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en)
+**Score:** 139 | **By:** iamjs | [Comments](https://news.ycombinator.com/item?id=50784883)
 
-### 2. [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)
-**Score:** 217 | **By:** throw0101d | [Comments](https://news.ycombinator.com/item?id=50772977)
+### 2. [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)
+**Score:** 284 | **By:** potluri | [Comments](https://news.ycombinator.com/item?id=50783316)
 
-### 3. [Cryptography changes in OpenSSH (in OpenBSD -current)](https://www.undeadly.org/cgi?action=article;sid=20261205121940)
-**Score:** 26 | **By:** upofadown | [Comments](https://news.ycombinator.com/item?id=50774635)
+### 3. [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria)
+**Score:** 179 | **By:** mleighton | [Comments](https://news.ycombinator.com/item?id=50716565)
 
-### 4. [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)
-**Score:** 433 | **By:** DeepLogin | [Comments](https://news.ycombinator.com/item?id=50771319)
+### 4. [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
+**Score:** 11 | **By:** thetrustworthy | [Comments](https://news.ycombinator.com/item?id=50785014)
 
-### 5. [Exercise may increase muscle size primarily by reducing protein breakdown](https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1)
-**Score:** 52 | **By:** gavinray | [Comments](https://news.ycombinator.com/item?id=50773964)
+### 5. [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/)
+**Score:** 30 | **By:** martin_hansen | [Comments](https://news.ycombinator.com/item?id=50784058)
 
-### 6. [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
-**Score:** 559 | **By:** DeepLogin | [Comments](https://news.ycombinator.com/item?id=50770970)
+### 6. [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+**Score:** 328 | **By:** weeha | [Comments](https://news.ycombinator.com/item?id=50781297)
 
-### 7. [OpenEMR Electronic Health Record Platform Under Siege](https://www.vulncheck.com/blog/openemr-under-siege)
-**Score:** 59 | **By:** ersinesen | [Comments](https://news.ycombinator.com/item?id=50772881)
+### 7. [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
+**Score:** 229 | **By:** supermatt | [Comments](https://news.ycombinator.com/item?id=50783703)
 
-### 8. [OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs)
-**Score:** 45 | **By:** tosh | [Comments](https://news.ycombinator.com/item?id=50773105)
+### 8. [Snakes can cartwheel, hilarious new slow-motion footage shows](https://www.sciencefocus.com/news/snakes-cartwheel-footage)
+**Score:** 325 | **By:** ColinWright | [Comments](https://news.ycombinator.com/item?id=50722008)
 
-### 9. [Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic](https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/)
-**Score:** 21 | **By:** mvip | [Comments](https://news.ycombinator.com/item?id=50773634)
+### 9. [OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY](https://twitter.com/ns123abc/status/2128911006709457268)
+**Score:** 103 | **By:** Noaidi | [Comments](https://news.ycombinator.com/item?id=50784182)
 
-### 10. [Pond – A Linux Operating System](https://www.butterfly.so/pond)
-**Score:** 23 | **By:** qifzer | [Comments](https://news.ycombinator.com/item?id=50774280)
+### 10. [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)
+**Score:** 341 | **By:** gmays | [Comments](https://news.ycombinator.com/item?id=50780836)
 
