@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-06
+**Generated on:** 2026-12-07
 
-### 1. [Tencent solves 65 unsolved math problems with open-weight models and traces](https://hy.tencent.ai/research/hymath?langVersion=en)
-**Score:** 139 | **By:** iamjs | [Comments](https://news.ycombinator.com/item?id=50784883)
+### 1. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+**Score:** 301 | **By:** susam | [Comments](https://news.ycombinator.com/item?id=50798828)
 
-### 2. [Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)
-**Score:** 284 | **By:** potluri | [Comments](https://news.ycombinator.com/item?id=50783316)
+### 2. [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+**Score:** 82 | **By:** handfuloflight | [Comments](https://news.ycombinator.com/item?id=50799662)
 
-### 3. [How Hot Are Mitochondria?](https://matthewleighton.substack.com/p/how-hot-are-mitochondria)
-**Score:** 179 | **By:** mleighton | [Comments](https://news.ycombinator.com/item?id=50716565)
+### 3. [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/)
+**Score:** 283 | **By:** nathanfig | [Comments](https://news.ycombinator.com/item?id=50797510)
 
-### 4. [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
-**Score:** 11 | **By:** thetrustworthy | [Comments](https://news.ycombinator.com/item?id=50785014)
+### 4. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+**Score:** 15 | **By:** acossta | [Comments](https://news.ycombinator.com/item?id=50800677)
 
-### 5. [Mt. Gox still hasn't finished paying creditors, 12 years on](https://blog.everstrike.io/mt-gox-repayment-timeline/)
-**Score:** 30 | **By:** martin_hansen | [Comments](https://news.ycombinator.com/item?id=50784058)
+### 5. [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
+**Score:** 65 | **By:** damontal | [Comments](https://news.ycombinator.com/item?id=50799396)
 
-### 6. [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
-**Score:** 328 | **By:** weeha | [Comments](https://news.ycombinator.com/item?id=50781297)
+### 6. [Small acts of kindness matter more than you think (2023)](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap)
+**Score:** 162 | **By:** NaOH | [Comments](https://news.ycombinator.com/item?id=50797321)
 
-### 7. [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
-**Score:** 229 | **By:** supermatt | [Comments](https://news.ycombinator.com/item?id=50783703)
+### 7. [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives)
+**Score:** 148 | **By:** woodruffw | [Comments](https://news.ycombinator.com/item?id=50797440)
 
-### 8. [Snakes can cartwheel, hilarious new slow-motion footage shows](https://www.sciencefocus.com/news/snakes-cartwheel-footage)
-**Score:** 325 | **By:** ColinWright | [Comments](https://news.ycombinator.com/item?id=50722008)
+### 8. [Xbox CLI](https://github.com/xbox/cli/blob/main/docs/README.md)
+**Score:** 92 | **By:** tosh | [Comments](https://news.ycombinator.com/item?id=50744488)
 
-### 9. [OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY](https://twitter.com/ns123abc/status/2128911006709457268)
-**Score:** 103 | **By:** Noaidi | [Comments](https://news.ycombinator.com/item?id=50784182)
+### 9. [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
+**Score:** 489 | **By:** gaybees | [Comments](https://news.ycombinator.com/item?id=50793983)
 
-### 10. [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)
-**Score:** 341 | **By:** gmays | [Comments](https://news.ycombinator.com/item?id=50780836)
+### 10. [Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies](https://arxiv.org/abs/2612.07426)
+**Score:** 136 | **By:** bathory | [Comments](https://news.ycombinator.com/item?id=50797112)
 
