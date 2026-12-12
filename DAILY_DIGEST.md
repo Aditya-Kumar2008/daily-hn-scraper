@@ -2,33 +2,33 @@
 
 **Generated on:** 2026-12-12
 
-### 1. [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
-**Score:** 1071 | **By:** sfkgtbor | [Comments](https://news.ycombinator.com/item?id=50857431)
+### 1. [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
+**Score:** 174 | **By:** momentmaker | [Comments](https://news.ycombinator.com/item?id=50870018)
 
-### 2. [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
-**Score:** 79 | **By:** rowbin | [Comments](https://news.ycombinator.com/item?id=50860580)
+### 2. [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+**Score:** 445 | **By:** asdfologist | [Comments](https://news.ycombinator.com/item?id=50867875)
 
-### 3. [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
-**Score:** 178 | **By:** tilt | [Comments](https://news.ycombinator.com/item?id=50859578)
+### 3. [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
+**Score:** 56 | **By:** UncleOxidant | [Comments](https://news.ycombinator.com/item?id=50869674)
 
-### 4. [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
-**Score:** 71 | **By:** simedw | [Comments](https://news.ycombinator.com/item?id=50838363)
+### 4. [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
+**Score:** 240 | **By:** coconutrandom | [Comments](https://news.ycombinator.com/item?id=50867196)
 
-### 5. [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
-**Score:** 278 | **By:** sourdecor | [Comments](https://news.ycombinator.com/item?id=50857365)
+### 5. [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
+**Score:** 247 | **By:** throwaway887228 | [Comments](https://news.ycombinator.com/item?id=50867581)
 
-### 6. [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
-**Score:** 82 | **By:** RachelF | [Comments](https://news.ycombinator.com/item?id=50859662)
+### 6. [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
+**Score:** 117 | **By:** ninjascotsman | [Comments](https://news.ycombinator.com/item?id=50861722)
 
-### 7. [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
-**Score:** 861 | **By:** RachelF | [Comments](https://news.ycombinator.com/item?id=50850418)
+### 7. [A Brain Tumor Patient's Journey](https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/)
+**Score:** 54 | **By:** sebg | [Comments](https://news.ycombinator.com/item?id=50842627)
 
-### 8. [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
-**Score:** 70 | **By:** lioeters | [Comments](https://news.ycombinator.com/item?id=50859459)
+### 8. [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+**Score:** 129 | **By:** coryalthoff | [Comments](https://news.ycombinator.com/item?id=50867211)
 
-### 9. [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
-**Score:** 206 | **By:** waximabbax | [Comments](https://news.ycombinator.com/item?id=50859326)
+### 9. [Sony's Camera BootROM Backdoor](https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html)
+**Score:** 45 | **By:** wondersky | [Comments](https://news.ycombinator.com/item?id=50855927)
 
-### 10. [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
-**Score:** 76 | **By:** amacneil | [Comments](https://news.ycombinator.com/item?id=50860362)
+### 10. [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
+**Score:** 187 | **By:** Rocka24 | [Comments](https://news.ycombinator.com/item?id=50865757)
 
