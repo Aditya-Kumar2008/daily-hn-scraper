@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-11
+**Generated on:** 2026-12-12
 
-### 1. [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
-**Score:** 370 | **By:** gwehrli | [Comments](https://news.ycombinator.com/item?id=50843712)
+### 1. [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+**Score:** 1071 | **By:** sfkgtbor | [Comments](https://news.ycombinator.com/item?id=50857431)
 
-### 2. [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/)
-**Score:** 87 | **By:** gjvc | [Comments](https://news.ycombinator.com/item?id=50823234)
+### 2. [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
+**Score:** 79 | **By:** rowbin | [Comments](https://news.ycombinator.com/item?id=50860580)
 
-### 3. [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/)
-**Score:** 153 | **By:** speckx | [Comments](https://news.ycombinator.com/item?id=50844197)
+### 3. [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
+**Score:** 178 | **By:** tilt | [Comments](https://news.ycombinator.com/item?id=50859578)
 
-### 4. [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
-**Score:** 406 | **By:** acossta | [Comments](https://news.ycombinator.com/item?id=50841026)
+### 4. [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/)
+**Score:** 71 | **By:** simedw | [Comments](https://news.ycombinator.com/item?id=50838363)
 
-### 5. [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html)
-**Score:** 306 | **By:** nick007 | [Comments](https://news.ycombinator.com/item?id=50843521)
+### 5. [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
+**Score:** 278 | **By:** sourdecor | [Comments](https://news.ycombinator.com/item?id=50857365)
 
-### 6. [Evangelion UI](https://www.ff.bio/ui/evangelion)
-**Score:** 244 | **By:** frownyface | [Comments](https://news.ycombinator.com/item?id=50842081)
+### 6. [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
+**Score:** 82 | **By:** RachelF | [Comments](https://news.ycombinator.com/item?id=50859662)
 
-### 7. [Breaking HDCP 2.x – Part 1: Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
-**Score:** 36 | **By:** piotrgrabowski | [Comments](https://news.ycombinator.com/item?id=50846306)
+### 7. [OpenFace – A permanent archive for open-source AI models](https://openface.co/)
+**Score:** 861 | **By:** RachelF | [Comments](https://news.ycombinator.com/item?id=50850418)
 
-### 8. [Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot)
-**Score:** 134 | **By:** robimoller | [Comments](https://news.ycombinator.com/item?id=50843876)
+### 8. [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
+**Score:** 70 | **By:** lioeters | [Comments](https://news.ycombinator.com/item?id=50859459)
 
-### 9. [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
-**Score:** 637 | **By:** theanonymousone | [Comments](https://news.ycombinator.com/item?id=50837516)
+### 9. [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
+**Score:** 206 | **By:** waximabbax | [Comments](https://news.ycombinator.com/item?id=50859326)
 
-### 10. [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)
-**Score:** 148 | **By:** shorez | [Comments](https://news.ycombinator.com/item?id=50843120)
+### 10. [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
+**Score:** 76 | **By:** amacneil | [Comments](https://news.ycombinator.com/item?id=50860362)
 
