@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-12
+**Generated on:** 2026-12-13
 
-### 1. [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
-**Score:** 174 | **By:** momentmaker | [Comments](https://news.ycombinator.com/item?id=50870018)
+### 1. [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
+**Score:** 263 | **By:** ADevWithAnIdea | [Comments](https://news.ycombinator.com/item?id=50880229)
 
-### 2. [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
-**Score:** 445 | **By:** asdfologist | [Comments](https://news.ycombinator.com/item?id=50867875)
+### 2. [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
+**Score:** 107 | **By:** david927 | [Comments](https://news.ycombinator.com/item?id=50880426)
 
-### 3. [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
-**Score:** 56 | **By:** UncleOxidant | [Comments](https://news.ycombinator.com/item?id=50869674)
+### 3. [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
+**Score:** 64 | **By:** subtlemuffins | [Comments](https://news.ycombinator.com/item?id=50881180)
 
-### 4. [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
-**Score:** 240 | **By:** coconutrandom | [Comments](https://news.ycombinator.com/item?id=50867196)
+### 4. [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
+**Score:** 180 | **By:** leephillips | [Comments](https://news.ycombinator.com/item?id=50839932)
 
-### 5. [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
-**Score:** 247 | **By:** throwaway887228 | [Comments](https://news.ycombinator.com/item?id=50867581)
+### 5. [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
+**Score:** 35 | **By:** vintagedave | [Comments](https://news.ycombinator.com/item?id=50851402)
 
-### 6. [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)
-**Score:** 117 | **By:** ninjascotsman | [Comments](https://news.ycombinator.com/item?id=50861722)
+### 6. [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)
+**Score:** 130 | **By:** pcvetkovski | [Comments](https://news.ycombinator.com/item?id=50879762)
 
-### 7. [A Brain Tumor Patient's Journey](https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/)
-**Score:** 54 | **By:** sebg | [Comments](https://news.ycombinator.com/item?id=50842627)
+### 7. [First steps on a new server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
+**Score:** 353 | **By:** dalvrosa | [Comments](https://news.ycombinator.com/item?id=50876802)
 
-### 8. [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
-**Score:** 129 | **By:** coryalthoff | [Comments](https://news.ycombinator.com/item?id=50867211)
+### 8. [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
+**Score:** 291 | **By:** theanonymousone | [Comments](https://news.ycombinator.com/item?id=50879862)
 
-### 9. [Sony's Camera BootROM Backdoor](https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html)
-**Score:** 45 | **By:** wondersky | [Comments](https://news.ycombinator.com/item?id=50855927)
+### 9. [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
+**Score:** 332 | **By:** xnx | [Comments](https://news.ycombinator.com/item?id=50869724)
 
-### 10. [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757)
-**Score:** 187 | **By:** Rocka24 | [Comments](https://news.ycombinator.com/item?id=50865757)
+### 10. [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/)
+**Score:** 69 | **By:** mooreds | [Comments](https://news.ycombinator.com/item?id=50872748)
 
