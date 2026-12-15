@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-13
+**Generated on:** 2026-12-15
 
-### 1. [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/)
-**Score:** 263 | **By:** ADevWithAnIdea | [Comments](https://news.ycombinator.com/item?id=50880229)
+### 1. [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+**Score:** 283 | **By:** bigwheels | [Comments](https://news.ycombinator.com/item?id=50899404)
 
-### 2. [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426)
-**Score:** 107 | **By:** david927 | [Comments](https://news.ycombinator.com/item?id=50880426)
+### 2. [Skydive](https://openai.com/index/meet-skydive/)
+**Score:** 1193 | **By:** amima | [Comments](https://news.ycombinator.com/item?id=50895017)
 
-### 3. [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
-**Score:** 64 | **By:** subtlemuffins | [Comments](https://news.ycombinator.com/item?id=50881180)
+### 3. [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+**Score:** 1972 | **By:** dares2573 | [Comments](https://news.ycombinator.com/item?id=50889013)
 
-### 4. [The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
-**Score:** 180 | **By:** leephillips | [Comments](https://news.ycombinator.com/item?id=50839932)
+### 4. [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
+**Score:** 28 | **By:** weddpros | [Comments](https://news.ycombinator.com/item?id=50854178)
 
-### 5. [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/)
-**Score:** 35 | **By:** vintagedave | [Comments](https://news.ycombinator.com/item?id=50851402)
+### 5. [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
+**Score:** 257 | **By:** steveklabnik | [Comments](https://news.ycombinator.com/item?id=50895419)
 
-### 6. [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)
-**Score:** 130 | **By:** pcvetkovski | [Comments](https://news.ycombinator.com/item?id=50879762)
+### 6. [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
+**Score:** 41 | **By:** renehsz | [Comments](https://news.ycombinator.com/item?id=50899849)
 
-### 7. [First steps on a new server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
-**Score:** 353 | **By:** dalvrosa | [Comments](https://news.ycombinator.com/item?id=50876802)
+### 7. [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
+**Score:** 230 | **By:** daRealDodo | [Comments](https://news.ycombinator.com/item?id=50896804)
 
-### 8. [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
-**Score:** 291 | **By:** theanonymousone | [Comments](https://news.ycombinator.com/item?id=50879862)
+### 8. [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
+**Score:** 155 | **By:** LelouBil | [Comments](https://news.ycombinator.com/item?id=50897197)
 
-### 9. [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)
-**Score:** 332 | **By:** xnx | [Comments](https://news.ycombinator.com/item?id=50869724)
+### 9. [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
+**Score:** 39 | **By:** renehsz | [Comments](https://news.ycombinator.com/item?id=50899866)
 
-### 10. [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/)
-**Score:** 69 | **By:** mooreds | [Comments](https://news.ycombinator.com/item?id=50872748)
+### 10. [Gemini Agent](https://gemini.google/overview/agent/)
+**Score:** 459 | **By:** asdfologist | [Comments](https://news.ycombinator.com/item?id=50893169)
 
