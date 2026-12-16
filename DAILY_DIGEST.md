@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-15
+**Generated on:** 2026-12-16
 
-### 1. [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
-**Score:** 283 | **By:** bigwheels | [Comments](https://news.ycombinator.com/item?id=50899404)
+### 1. [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
+**Score:** 256 | **By:** zdw | [Comments](https://news.ycombinator.com/item?id=50912948)
 
-### 2. [Skydive](https://openai.com/index/meet-skydive/)
-**Score:** 1193 | **By:** amima | [Comments](https://news.ycombinator.com/item?id=50895017)
+### 2. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+**Score:** 1860 | **By:** edent | [Comments](https://news.ycombinator.com/item?id=50906571)
 
-### 3. [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
-**Score:** 1972 | **By:** dares2573 | [Comments](https://news.ycombinator.com/item?id=50889013)
+### 3. [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)
+**Score:** 341 | **By:** sklargh | [Comments](https://news.ycombinator.com/item?id=50910525)
 
-### 4. [How to get P-384 certificates from Let's Encrypt](https://sslboard.com/blog/p384-certificates-lets-encrypt.md/)
-**Score:** 28 | **By:** weddpros | [Comments](https://news.ycombinator.com/item?id=50854178)
+### 4. [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+**Score:** 637 | **By:** aghuang | [Comments](https://news.ycombinator.com/item?id=50909348)
 
-### 5. [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
-**Score:** 257 | **By:** steveklabnik | [Comments](https://news.ycombinator.com/item?id=50895419)
+### 5. [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+**Score:** 243 | **By:** ravenical | [Comments](https://news.ycombinator.com/item?id=50911482)
 
-### 6. [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
-**Score:** 41 | **By:** renehsz | [Comments](https://news.ycombinator.com/item?id=50899849)
+### 6. [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/)
+**Score:** 392 | **By:** blueSky1989 | [Comments](https://news.ycombinator.com/item?id=50913048)
 
-### 7. [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
-**Score:** 230 | **By:** daRealDodo | [Comments](https://news.ycombinator.com/item?id=50896804)
+### 7. [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
+**Score:** 28 | **By:** fzliu | [Comments](https://news.ycombinator.com/item?id=50913660)
 
-### 8. [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
-**Score:** 155 | **By:** LelouBil | [Comments](https://news.ycombinator.com/item?id=50897197)
+### 8. [Hospital closures cut patient mortality by shifting patients to better hospitals](https://www.aeaweb.org/articles?id=10.1257/aer.20231366)
+**Score:** 54 | **By:** brandonb | [Comments](https://news.ycombinator.com/item?id=50912733)
 
-### 9. [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
-**Score:** 39 | **By:** renehsz | [Comments](https://news.ycombinator.com/item?id=50899866)
+### 9. [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
+**Score:** 104 | **By:** syntheticheart | [Comments](https://news.ycombinator.com/item?id=50911359)
 
-### 10. [Gemini Agent](https://gemini.google/overview/agent/)
-**Score:** 459 | **By:** asdfologist | [Comments](https://news.ycombinator.com/item?id=50893169)
+### 10. [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
+**Score:** 353 | **By:** technics256 | [Comments](https://news.ycombinator.com/item?id=50905666)
 
