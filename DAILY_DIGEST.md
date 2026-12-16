@@ -2,33 +2,30 @@
 
 **Generated on:** 2026-12-16
 
-### 1. [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
-**Score:** 256 | **By:** zdw | [Comments](https://news.ycombinator.com/item?id=50912948)
+### 1. [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+**Score:** 397 | **By:** acossta | [Comments](https://news.ycombinator.com/item?id=50921547)
 
-### 2. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
-**Score:** 1860 | **By:** edent | [Comments](https://news.ycombinator.com/item?id=50906571)
+### 2. [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
+**Score:** 211 | **By:** deroe | [Comments](https://news.ycombinator.com/item?id=50921788)
 
-### 3. [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy)
-**Score:** 341 | **By:** sklargh | [Comments](https://news.ycombinator.com/item?id=50910525)
+### 3. [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
+**Score:** 260 | **By:** frizlab | [Comments](https://news.ycombinator.com/item?id=50920167)
 
-### 4. [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
-**Score:** 637 | **By:** aghuang | [Comments](https://news.ycombinator.com/item?id=50909348)
+### 4. [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
+**Score:** 222 | **By:** alfanick | [Comments](https://news.ycombinator.com/item?id=50920909)
 
-### 5. [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
-**Score:** 243 | **By:** ravenical | [Comments](https://news.ycombinator.com/item?id=50911482)
+### 5. [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
+**Score:** 89 | **By:** eigenBasis | [Comments](https://news.ycombinator.com/item?id=50921804)
 
-### 6. [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/)
-**Score:** 392 | **By:** blueSky1989 | [Comments](https://news.ycombinator.com/item?id=50913048)
+### 6. [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
+**Score:** 156 | **By:** mfrw | [Comments](https://news.ycombinator.com/item?id=50919789)
 
-### 7. [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/)
-**Score:** 28 | **By:** fzliu | [Comments](https://news.ycombinator.com/item?id=50913660)
+### 7. [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
+**Score:** 318 | **By:** malshe | [Comments](https://news.ycombinator.com/item?id=50921426)
 
-### 8. [Hospital closures cut patient mortality by shifting patients to better hospitals](https://www.aeaweb.org/articles?id=10.1257/aer.20231366)
-**Score:** 54 | **By:** brandonb | [Comments](https://news.ycombinator.com/item?id=50912733)
+### 8. [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)
+**Score:** 218 | **By:** reimertz | [Comments](https://news.ycombinator.com/item?id=50918356)
 
-### 9. [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/)
-**Score:** 104 | **By:** syntheticheart | [Comments](https://news.ycombinator.com/item?id=50911359)
-
-### 10. [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
-**Score:** 353 | **By:** technics256 | [Comments](https://news.ycombinator.com/item?id=50905666)
+### 9. [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
+**Score:** 379 | **By:** Ericuka | [Comments](https://news.ycombinator.com/item?id=50917360)
 
