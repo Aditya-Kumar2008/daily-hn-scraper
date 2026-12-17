@@ -1,31 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-16
+**Generated on:** 2026-12-17
 
-### 1. [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
-**Score:** 397 | **By:** acossta | [Comments](https://news.ycombinator.com/item?id=50921547)
+### 1. [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+**Score:** 75 | **By:** laurex | [Comments](https://news.ycombinator.com/item?id=50936183)
 
-### 2. [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)
-**Score:** 211 | **By:** deroe | [Comments](https://news.ycombinator.com/item?id=50921788)
+### 2. [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)
+**Score:** 73 | **By:** hirako2000 | [Comments](https://news.ycombinator.com/item?id=50935665)
 
-### 3. [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-**Score:** 260 | **By:** frizlab | [Comments](https://news.ycombinator.com/item?id=50920167)
+### 3. [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)
+**Score:** 2113 | **By:** slopinthebag | [Comments](https://news.ycombinator.com/item?id=50927980)
 
-### 4. [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
-**Score:** 222 | **By:** alfanick | [Comments](https://news.ycombinator.com/item?id=50920909)
+### 4. [CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection](https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp)
+**Score:** 33 | **By:** petecooper | [Comments](https://news.ycombinator.com/item?id=50936130)
 
-### 5. [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)
-**Score:** 89 | **By:** eigenBasis | [Comments](https://news.ycombinator.com/item?id=50921804)
+### 5. [The end of Anna's Archive](https://annas-archive.gl/)
+**Score:** 3582 | **By:** jarboot | [Comments](https://news.ycombinator.com/item?id=50924202)
 
-### 6. [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
-**Score:** 156 | **By:** mfrw | [Comments](https://news.ycombinator.com/item?id=50919789)
+### 6. [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107)
+**Score:** 400 | **By:** busssard | [Comments](https://news.ycombinator.com/item?id=50933107)
 
-### 7. [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
-**Score:** 318 | **By:** malshe | [Comments](https://news.ycombinator.com/item?id=50921426)
+### 7. [Own Your Phone](https://www.ownyourphone.org/)
+**Score:** 1502 | **By:** todsacerdoti | [Comments](https://news.ycombinator.com/item?id=50925154)
 
-### 8. [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)
-**Score:** 218 | **By:** reimertz | [Comments](https://news.ycombinator.com/item?id=50918356)
+### 8. [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
+**Score:** 222 | **By:** antononcube | [Comments](https://news.ycombinator.com/item?id=50877720)
 
-### 9. [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
-**Score:** 379 | **By:** Ericuka | [Comments](https://news.ycombinator.com/item?id=50917360)
+### 9. [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/)
+**Score:** 647 | **By:** sdko | [Comments](https://news.ycombinator.com/item?id=50926931)
+
+### 10. [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)
+**Score:** 542 | **By:** MarcScott | [Comments](https://news.ycombinator.com/item?id=50928210)
 
