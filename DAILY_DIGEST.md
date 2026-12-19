@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-18
+**Generated on:** 2026-12-19
 
-### 1. [Show HN: Everything Is Shit Now](https://enshittification.peng.ly/)
-**Score:** 534 | **By:** pengly | [Comments](https://news.ycombinator.com/item?id=50950460)
+### 1. [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
+**Score:** 478 | **By:** 0-day | [Comments](https://news.ycombinator.com/item?id=50962809)
 
-### 2. [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/)
-**Score:** 110 | **By:** illo | [Comments](https://news.ycombinator.com/item?id=50951237)
+### 2. [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
+**Score:** 81 | **By:** ibobev | [Comments](https://news.ycombinator.com/item?id=50920154)
 
-### 3. [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
-**Score:** 231 | **By:** matt_d | [Comments](https://news.ycombinator.com/item?id=50948647)
+### 3. [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
+**Score:** 1279 | **By:** rendx | [Comments](https://news.ycombinator.com/item?id=50955002)
 
-### 4. [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328)
-**Score:** 276 | **By:** ratio53 | [Comments](https://news.ycombinator.com/item?id=50950000)
+### 4. [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
+**Score:** 6 | **By:** ExMachina73 | [Comments](https://news.ycombinator.com/item?id=50964784)
 
-### 5. [The Hacker News community in your city](https://meet.hn)
-**Score:** 593 | **By:** so-cal-schemer | [Comments](https://news.ycombinator.com/item?id=50947153)
+### 5. [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+**Score:** 620 | **By:** giancarlostoro | [Comments](https://news.ycombinator.com/item?id=50957517)
 
-### 6. [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
-**Score:** 417 | **By:** goodburb | [Comments](https://news.ycombinator.com/item?id=50947421)
+### 6. [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
+**Score:** 313 | **By:** cwaffles | [Comments](https://news.ycombinator.com/item?id=50960211)
 
-### 7. [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472)
-**Score:** 95 | **By:** sirobg | [Comments](https://news.ycombinator.com/item?id=50950472)
+### 7. [The Missing IBM Slides](https://mylesmarino.com/posts/ibm)
+**Score:** 106 | **By:** tjwds | [Comments](https://news.ycombinator.com/item?id=50919853)
 
-### 8. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
-**Score:** 1512 | **By:** terramex | [Comments](https://news.ycombinator.com/item?id=50940325)
+### 8. [PureDarwin 2026.12: A Fresh Start](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html)
+**Score:** 58 | **By:** nateb2022 | [Comments](https://news.ycombinator.com/item?id=50915267)
 
-### 9. [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
-**Score:** 9 | **By:** antononcube | [Comments](https://news.ycombinator.com/item?id=50951473)
+### 9. [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
+**Score:** 538 | **By:** notfried | [Comments](https://news.ycombinator.com/item?id=50957790)
 
-### 10. [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
-**Score:** 1570 | **By:** laurex | [Comments](https://news.ycombinator.com/item?id=50936183)
+### 10. [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
+**Score:** 159 | **By:** kuahyeow | [Comments](https://news.ycombinator.com/item?id=50961089)
 
