@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-19
+**Generated on:** 2026-12-20
 
-### 1. [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
-**Score:** 478 | **By:** 0-day | [Comments](https://news.ycombinator.com/item?id=50962809)
+### 1. [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
+**Score:** 298 | **By:** ashbreaker | [Comments](https://news.ycombinator.com/item?id=50976255)
 
-### 2. [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)
-**Score:** 81 | **By:** ibobev | [Comments](https://news.ycombinator.com/item?id=50920154)
+### 2. [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+**Score:** 146 | **By:** johndamaia | [Comments](https://news.ycombinator.com/item?id=50975131)
 
-### 3. [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
-**Score:** 1279 | **By:** rendx | [Comments](https://news.ycombinator.com/item?id=50955002)
+### 3. [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
+**Score:** 279 | **By:** colinmcd | [Comments](https://news.ycombinator.com/item?id=50974454)
 
-### 4. [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
-**Score:** 6 | **By:** ExMachina73 | [Comments](https://news.ycombinator.com/item?id=50964784)
+### 4. [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
+**Score:** 101 | **By:** cauliflower99 | [Comments](https://news.ycombinator.com/item?id=50945257)
 
-### 5. [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
-**Score:** 620 | **By:** giancarlostoro | [Comments](https://news.ycombinator.com/item?id=50957517)
+### 5. [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
+**Score:** 45 | **By:** qwertox | [Comments](https://news.ycombinator.com/item?id=50975293)
 
-### 6. [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
-**Score:** 313 | **By:** cwaffles | [Comments](https://news.ycombinator.com/item?id=50960211)
+### 6. [Great Stalacpipe Organ](https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ)
+**Score:** 26 | **By:** maxweylandt | [Comments](https://news.ycombinator.com/item?id=50950128)
 
-### 7. [The Missing IBM Slides](https://mylesmarino.com/posts/ibm)
-**Score:** 106 | **By:** tjwds | [Comments](https://news.ycombinator.com/item?id=50919853)
+### 7. [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
+**Score:** 108 | **By:** Rochus | [Comments](https://news.ycombinator.com/item?id=50929628)
 
-### 8. [PureDarwin 2026.12: A Fresh Start](https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html)
-**Score:** 58 | **By:** nateb2022 | [Comments](https://news.ycombinator.com/item?id=50915267)
+### 8. [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
+**Score:** 21 | **By:** ibobev | [Comments](https://news.ycombinator.com/item?id=50937697)
 
-### 9. [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
-**Score:** 538 | **By:** notfried | [Comments](https://news.ycombinator.com/item?id=50957790)
+### 9. [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)
+**Score:** 49 | **By:** asadm | [Comments](https://news.ycombinator.com/item?id=50939404)
 
-### 10. [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
-**Score:** 159 | **By:** kuahyeow | [Comments](https://news.ycombinator.com/item?id=50961089)
+### 10. [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
+**Score:** 1600 | **By:** f6v | [Comments](https://news.ycombinator.com/item?id=50968353)
 
