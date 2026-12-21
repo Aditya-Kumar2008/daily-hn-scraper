@@ -1,34 +1,34 @@
 # Hacker News Daily Digest
 
-**Generated on:** 2026-12-20
+**Generated on:** 2026-12-21
 
-### 1. [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
-**Score:** 298 | **By:** ashbreaker | [Comments](https://news.ycombinator.com/item?id=50976255)
+### 1. [Pi Roam](https://pi.dev/roam)
+**Score:** 49 | **By:** warthog | [Comments](https://news.ycombinator.com/item?id=50993391)
 
-### 2. [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
-**Score:** 146 | **By:** johndamaia | [Comments](https://news.ycombinator.com/item?id=50975131)
+### 2. [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
+**Score:** 93 | **By:** acossta | [Comments](https://news.ycombinator.com/item?id=50992330)
 
-### 3. [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
-**Score:** 279 | **By:** colinmcd | [Comments](https://news.ycombinator.com/item?id=50974454)
+### 3. [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/)
+**Score:** 210 | **By:** chaos_emergent | [Comments](https://news.ycombinator.com/item?id=50990663)
 
-### 4. [We Still Need to Memorise](https://www.dcaulfield.com/memorisation-chatgpt)
-**Score:** 101 | **By:** cauliflower99 | [Comments](https://news.ycombinator.com/item?id=50945257)
+### 4. [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
+**Score:** 110 | **By:** jjgreen | [Comments](https://news.ycombinator.com/item?id=50991498)
 
-### 5. [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
-**Score:** 45 | **By:** qwertox | [Comments](https://news.ycombinator.com/item?id=50975293)
+### 5. [Darktable 5.8.0](https://www.darktable.org/2026/12/darktable-5.8.0-released/)
+**Score:** 129 | **By:** xiaoyu2006 | [Comments](https://news.ycombinator.com/item?id=50991037)
 
-### 6. [Great Stalacpipe Organ](https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ)
-**Score:** 26 | **By:** maxweylandt | [Comments](https://news.ycombinator.com/item?id=50950128)
+### 6. [A Protein-Folding Expert Would Like a Word with Mathematicians](https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/)
+**Score:** 126 | **By:** ourmandave | [Comments](https://news.ycombinator.com/item?id=50991112)
 
-### 7. [The reconstructed Simula 1986 standard is now available](https://news.ycombinator.com/item?id=50929628)
-**Score:** 108 | **By:** Rochus | [Comments](https://news.ycombinator.com/item?id=50929628)
+### 7. [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)
+**Score:** 208 | **By:** frostbyte7 | [Comments](https://news.ycombinator.com/item?id=50989948)
 
-### 8. [Rome: Rise and Fall – A new C64 strategy game](https://windigoproductions.itch.io/rome-rise-and-fall)
-**Score:** 21 | **By:** ibobev | [Comments](https://news.ycombinator.com/item?id=50937697)
+### 8. [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds)
+**Score:** 15 | **By:** giuliomagnifico | [Comments](https://news.ycombinator.com/item?id=50993159)
 
-### 9. [Show HN: Tiny Camera with Lidar and SLAM for drones and robots](https://mightycamera.com/pro)
-**Score:** 49 | **By:** asadm | [Comments](https://news.ycombinator.com/item?id=50939404)
+### 9. [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)
+**Score:** 694 | **By:** ISNIT | [Comments](https://news.ycombinator.com/item?id=50991352)
 
-### 10. [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
-**Score:** 1600 | **By:** f6v | [Comments](https://news.ycombinator.com/item?id=50968353)
+### 10. [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
+**Score:** 334 | **By:** robin_reala | [Comments](https://news.ycombinator.com/item?id=50988234)
 
